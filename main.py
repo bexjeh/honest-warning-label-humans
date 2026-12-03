@@ -1,6 +1,6 @@
 import os
 
-LINE = "WARNING: Will remember every embarrassing thing you did in 2009 and replay it at 3 a.m."
+LINE = "WARNING: Will spend 12 minutes in the self-checkout line to avoid talking to anyone, then flag down a cashier to fix it."
 
 
 def verify_entry():
