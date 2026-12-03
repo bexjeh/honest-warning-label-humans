@@ -1,6 +1,17 @@
+# Honest Warning Label for Humans — revision 3.
+#
+# Revision 3 keeps the r2 method (a concrete, relatable human behaviour
+# with a reversal) but changes the behaviour entirely: r2 was the
+# self-checkout dodge, and it improved the score sharply (486 to 602).
+# R3 takes a new behaviour instead: nodding at the neighbour for six
+# years without ever learning their name. Freshness checked against all
+# 2,869 field titles: "neighbour" scores 0 hits; the rehearsing-phone-call
+# and choosing-a-film angles were rejected before use because both already
+# exist in the field. Gate for this bounty is 1-180 characters, max 25 words.
+
 import os
 
-LINE = "WARNING: Will spend 12 minutes in the self-checkout line to avoid talking to anyone, then flag down a cashier to fix it."
+LINE = "WARNING: Will nod at the neighbour for 6 years without ever learning their name."
 
 
 def verify_entry():
